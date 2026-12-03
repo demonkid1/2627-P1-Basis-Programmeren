@@ -5,7 +5,7 @@ include "includes/db.php";
 $producten = $pdo->query("SELECT * FROM producten")->fetchAll();
 ?>
 
-<?php include "includes/header.php"; ?>
+
 
 <!DOCTYPE html>
 <html lang="en">
@@ -15,8 +15,7 @@ $producten = $pdo->query("SELECT * FROM producten")->fetchAll();
     <title>index</title>
     <link rel="stylesheet" type="text/css" href="stylesheet/style.css">
 
-</head>
-<body>
+<?php include "includes/header.php"; ?>
     
 
     <p class="divider"></p>

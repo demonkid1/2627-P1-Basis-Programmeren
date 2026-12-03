@@ -24,7 +24,9 @@ $product = $stmt->fetch();
     <title>item</title>
 </head>
 <body>
-   <p class="divider"></p>
+
+
+<p class="divider"></p>
 <div class="moveitem">
     <img src="images/<?php echo$product['afbeelding']; ?>" alt="<?php echo$product['naam']; ?>">
     <div class="moveitem">
@@ -38,7 +40,7 @@ $product = $stmt->fetch();
     </div>
 </div>
     <button><a href="index.php">Back</a></button>
-    <button><a href="form.php">Buy</a></button>
+     <button><a href="form.php?id=<?php echo $product['id']; ?>" class="knop">Buy</a></button>
         
 </body>
 </html>

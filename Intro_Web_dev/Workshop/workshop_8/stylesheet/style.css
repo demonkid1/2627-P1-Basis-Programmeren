@@ -3,6 +3,7 @@ body{
 }
 
 header{
+    padding-top: 100px;
     color: black;
     text-align: center;
     position: relative;

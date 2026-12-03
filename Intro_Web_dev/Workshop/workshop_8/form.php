@@ -19,11 +19,12 @@ $product = $stmt->fetch();
     <title>Document</title>
 </head>
 <body>
-    
+    <h2>Bestellen: <?php echo $product['naam']; ?></h2>
     
     
     <p class="divider"></p>
     <form class="moveForm">
+    <input type="hidden" name="product_id" value="<?php echo$product['id']; ?>">
     <div>
     <label for="voornaam">Voornaam</label>
     <input type="text" name="voornaam" required> 

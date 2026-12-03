@@ -19,10 +19,11 @@ $product = $stmt->fetch();
     <title>Document</title>
 </head>
 <body>
-    <h2>Bestellen: <?php echo $product['naam']; ?></h2>
-    
-    
     <p class="divider"></p>
+    <h2 class = "moveForm">Bestellen: <?php echo $product['naam']; ?></h2>
+    
+    
+    
     <form class="moveForm">
     <input type="hidden" name="product_id" value="<?php echo$product['id']; ?>">
     <div>
@@ -40,7 +41,7 @@ $product = $stmt->fetch();
     <div>
     <label for="email">E-mail</label>
     <input type="email" name="email" required> 
-    <input type="submit" value="Versturen">
+    <input href="bedankt.php" type="submit" value="Versturen">
     </div>
 
     <button><a href="index.php">Back</a></button>

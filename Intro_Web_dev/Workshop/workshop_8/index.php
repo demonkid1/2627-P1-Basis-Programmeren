@@ -7,13 +7,6 @@ $producten = $pdo->query("SELECT * FROM producten")->fetchAll();
 
 <?php include "includes/header.php"; ?>
 
-<!-- <?php
-echo "<pre>";
-print_r($producten[0]);
-echo "</pre>";
-?> -->
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -30,14 +23,21 @@ echo "</pre>";
 
 
 
+<div class="producten">
     <?php foreach ($producten as $product) { ?>
-        <div class="rij">
-            <img src="images/<?php echo $product['afbeelding']; ?>" alt="<?php echo $product['naam']; ?>">
+        <div class="product">
+            <img src="images/<?php echo $product['afbeelding']; ?>"
+                 alt="<?php echo $product['naam']; ?>">
             <h3><?php echo $product['naam']; ?></h3>
-            <p class="prijs">&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
-            <button class="abutton"><a href="item.php?id=<?php echo $product['id']; ?>" class="knop">Bekijk</a></button>
+            <p class="prijs">
+                € <?php echo number_format($product['prijs'], 2, ',', '.'); ?>
+            </p>
+            <a href="item.php?id=<?php echo $product['id']; ?>" class="knop">
+                Bekijk
+            </a>
         </div>
     <?php } ?>
+</div>
 
 
 

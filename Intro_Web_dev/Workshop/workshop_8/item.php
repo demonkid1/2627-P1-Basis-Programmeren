@@ -8,7 +8,7 @@ $stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
 $stmt->execute([$id]);
 $product = $stmt->fetch();
 
-echo "Je hebt product " . $id . " gekozen.";
+
 ?>
 <?php include "includes/header.php"; ?>
 

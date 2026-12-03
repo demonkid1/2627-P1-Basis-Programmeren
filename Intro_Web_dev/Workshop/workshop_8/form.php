@@ -1,10 +1,14 @@
 <?php
 include "includes/db.php";
-// Haal alle producten uit de database
-$producten = $pdo->query("SELECT * FROM producten")->fetchAll();
+// Welk product wordt besteld? bestellen.php?id=1
+$id = $_GET['id'] ?? 0;
+$stmt = $pdo->prepare("SELECT * FROM producten WHERE id = ?");
+$stmt->execute([$id]);
+$product = $stmt->fetch();
 ?>
-
 <?php include "includes/header.php"; ?>
+
+
 
 <!DOCTYPE html>
 <html lang="en">

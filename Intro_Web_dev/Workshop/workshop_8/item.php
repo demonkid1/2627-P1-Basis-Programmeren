@@ -27,21 +27,19 @@ $product = $stmt->fetch();
 
 
 <p class="divider"></p>
-<div class="moveitem">
+
     
     <div class="moveitem">
         <img src="images/<?php echo$product['afbeelding']; ?>" alt="<?php echo$product['naam']; ?>">
         <h2><?php echo $product['naam']; ?></h2>
         <p class="prijs">&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
-
-         <div class="scroldown">
+    <div class="scroldown">
         <p><?php echo $product['omschrijving']; ?></p>
-        
-         </div>
-        <button><a href="index.php">Back</a></button>
-     <button><a href="form.php?id=<?php echo $product['id']; ?>" class="knop">Buy</a></button>
     </div>
-</div>
+        <button><a href="index.php">Back</a></button>
+        <button><a href="form.php?id=<?php echo $product['id']; ?>" class="knop">Buy</a></button>
+    </div>
+
    
         
 </body>

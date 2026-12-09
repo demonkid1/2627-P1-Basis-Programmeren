@@ -1,3 +1,14 @@
+:root{
+    --red: red;
+    --black: black;
+    --green: green;
+    --white: white;
+    --customC1: #ccc;
+    --customC2: #b7b7b7;
+    --customC3: #ffffff;
+    --customC4: #d9480f;
+}
+
 body{
     margin: 0;
     overflow-x: clip;
@@ -5,16 +16,21 @@ body{
 
 header{
     padding-top: 100px;
-    color: black;
+    color: var(--black);
     text-align: center;
     position: relative;
     font-family: Georgia, serif;
     bottom: 22px;  
-    text-shadow: 2px 2px red;
+    text-shadow: 2px 2px var(--red);
     height: 200px;
     background-image: url("../images/image.jpg");
     background-size: cover;
     background-position-y: -10px;
+}
+
+@keyframes verschijnen{
+   0% {opacity: 0; transform: translateY(30px);}
+   100% {opacity: 1; transform: translateY(0);}
 }
 
 .ButtonA{
@@ -54,7 +70,7 @@ header{
 
 .divA {
   width: 300px;
-  border: 15px solid rgb(255, 255, 255);
+  border: 15px solid var(--white);
   padding: 50px;
   margin: 20px;
   font-family: Georgia, serif;
@@ -63,14 +79,13 @@ header{
 .scroldown{
     position: relative;
     font-size: 25px;
-    
-    background-color: grey;
-    color: black;
+    background-color: var(--customC2);
+    color: var(--black);
     padding: 20px;
     width: 400px;
     height: 100px;
     overflow: scroll;
-    border: 1px solid #ccc;
+    border: 1px solid var(--customC1);
     font-family: Georgia, serif;
 }
 
@@ -81,13 +96,19 @@ header{
 }
 
 .blok {
-    background-color: #d9480f;
-    color: #ffffff;
+    background-color: var(--customC4);
+    color: var(--customC3);
     width: 100px;
     height: 100px;
     font-family: Georgia, serif;
 }
 
+.product:nth-child(2) { animation-delay: 0.1s; }
+.product:nth-child(3) { animation-delay: 0.2s; }
+.product:nth-child(4) { animation-delay: 0.3s; }
+.product:nth-child(5) { animation-delay: 0.4s; }
+.product:nth-child(6) { animation-delay: 0.5s; }
+    
 .producten {
     width: 90%;
     display: flex;
@@ -98,19 +119,28 @@ header{
 }
 
 .product {
+    animation: verschijnen 0.6s ease-out backwards;
     position: relative;
     left: 30px;
     width: 270px;
-    background: #b7b7b7;
+    background: var(--customC2);
     text-align: center;
     padding: 45px;
     justify-self: center;
 }
 
+.product:hover{
+    background: var(--customC1);
+    box-shadow: 0 12px 24px var(--black);;
+}
+
 .productImgBox {
-    width: 300px;
-    height: auto;
-    background: #FF0000;
+ overflow: hidden;
+ border-radius: 4px;
+}
+
+.product:hover .productImgBox img{
+    transform: scale(1.1);
 }
 
 .product img {
@@ -120,19 +150,19 @@ header{
 }
 
 .prijs {
-    color: green;
+    color: var(--green);
 }
 
 .Cblack{
-    color: black;
+    color: var(--black);
 }
 
 .body{
-    color: red;
+    color: var(--red);
 }
 
 .R{
-    color: red;
+    color: var(--red);
 }
 
 .moveForm{

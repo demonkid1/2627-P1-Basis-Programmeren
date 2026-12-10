@@ -19,7 +19,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $productId !== false && $aantal !==
 <?php include "includes/header.php"; ?>
 
 <link rel="stylesheet" type="text/css" href="stylesheet/style.css">
-
+<div class="moveitem">
 <?php if (!$product) { ?>
     <h2>Bestelling niet gelukt</h2>
     <p>De bestelling is ongeldig of het product kon niet worden gevonden. Probeer het opnieuw.</p>
@@ -34,3 +34,4 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $productId !== false && $aantal !==
         Totaal: &euro; <?php echo number_format($totaal, 2, ',', '.'); ?>
     </p>
 <?php } ?>
+</div>

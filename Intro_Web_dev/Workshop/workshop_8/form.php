@@ -19,9 +19,9 @@ $product = $stmt->fetch();
 
 
     <p class="divider"></p>
-    <h2 class="moveForm">Bestellen: <?php echo htmlspecialchars($product['naam'], ENT_QUOTES, 'UTF-8'); ?></h2>
+    <h2 class="moveitem">Bestellen: <?php echo htmlspecialchars($product['naam'], ENT_QUOTES, 'UTF-8'); ?></h2>
 
-    <form action="bedankt.php" method="post" class="moveForm">
+    <form action="bedankt.php" method="post" class="moveitem">
         <input type="hidden" name="product_id" value="<?php echo (int) $product['id']; ?>">
         <div>
             <label for="voornaam">Voornaam</label>

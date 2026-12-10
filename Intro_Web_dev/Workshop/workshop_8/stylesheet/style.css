@@ -28,6 +28,15 @@ header{
     background-position-y: -10px;
 }
 
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--customC2);   
+    margin-top: 8px;
+}
+
 @keyframes verschijnen{
    0% {opacity: 0; transform: translateY(30px);}
    100% {opacity: 1; transform: translateY(0);}

@@ -31,7 +31,7 @@ $product = $stmt->fetch();
     
     <div class="moveitem">
         <img src="images/<?php echo$product['afbeelding']; ?>" alt="<?php echo$product['naam']; ?>">
-        <h2><?php echo $product['naam']; ?></h2>
+        <h1><?php echo $product['naam']; ?></h1>
         <p class="prijs">&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
     <div class="scroldown">
         <p><?php echo $product['omschrijving']; ?></p>

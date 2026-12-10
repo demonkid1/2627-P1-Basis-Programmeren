@@ -21,11 +21,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $productId !== false && $aantal !==
 <link rel="stylesheet" type="text/css" href="stylesheet/style.css">
 <div class="moveitem">
 <?php if (!$product) { ?>
-    <h2>Bestelling niet gelukt</h2>
+    <h1>Bestelling niet gelukt</h1>
     <p>De bestelling is ongeldig of het product kon niet worden gevonden. Probeer het opnieuw.</p>
     <a href="index.php">Terug naar het overzicht</a>
 <?php } else { ?>
-    <h2>Bedankt, <?php echo htmlspecialchars($voornaam, ENT_QUOTES, 'UTF-8'); ?>!</h2>
+    <h1>Bedankt, <?php echo htmlspecialchars($voornaam, ENT_QUOTES, 'UTF-8'); ?>!</h1>
     <p>Je bestelling van de <strong><?php echo htmlspecialchars($product['naam'], ENT_QUOTES, 'UTF-8'); ?></strong> is ontvangen.</p>
 
     <?php $totaal = $aantal * $product['prijs']; ?>

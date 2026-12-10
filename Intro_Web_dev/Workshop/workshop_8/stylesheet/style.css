@@ -111,9 +111,9 @@ header{
     
 .producten {
     width: 90%;
-    display: flex;
-    justify-self: center;
-    gap: 20px; 
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 250px;
     flex-wrap: wrap;
     transform: translateX(4%);
 }

@@ -29,7 +29,7 @@ header{
 }
 
 h2::after {
-    content: "";
+    content: "asd";
     display: block;
     width: 60px;
     height: 4px;
